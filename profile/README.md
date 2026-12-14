@@ -13,8 +13,7 @@ feel alive.
 
 ## 🎙️ Introducing Project Prosodia
 
-Our flagship initiative is
-**[Project Prosodia](https://github.com/FerroLoop/Prosodia)**—an
+**[Project Prosodia](https://github.com/FerroLoop/Prosodia)** is an
 open-source, on-device dramatic audiobook engine in Rust. It splits long-form
 narration into a protocol-based pipeline separating semantic direction (the
 **Director**, powered by **Gemma 4 E2B** via LiteRT-LM reading ahead to decide
