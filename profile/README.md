@@ -11,9 +11,9 @@ feel alive.
 
 ---
 
-## 🔄 Introducing Agent Orchestration Platform
+## 🔄 Introducing The FerroLoop Platform
 
-**[Agent Orchestraton Platform](https://github.com/FerroLoop/Agent-Orchestration-Platform)** is our
+**[FerroLooop Platform](https://github.com/FerroLoop/FerroLoop-Platform)** is our
 self-hosted, cross-vendor agentic orchestration and governance suite in Rust
 (Edition 2024, Apache-2.0). The `fl` CLI gates high-regret actions against
 executable checks, runs multi-step DAG workflows (`fl flow`) and architecture
@@ -22,7 +22,7 @@ coordinates five coding-agent runtimes (**Claude Code**, **Antigravity**,
 **Codex**, **Muse**, and **Grok**) under hard time, token, and spend
 ceilings—without cloud accounts, vendor lock-in, or per-seat licensing.
 
-### The Agent Orchestration Platform — Sub-Projects
+### The FerroLoop Platform — Sub-Projects
 
 Sub-Projects of the main platform:
 
